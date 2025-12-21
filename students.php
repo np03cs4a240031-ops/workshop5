@@ -17,6 +17,7 @@ foreach ($lines as $line) {
 }
 }
 ?>
-
+<br><br>
+<button type="button" onclick="location.href='index.php'">Back to List</button>
 
 <?php include 'footer.php'; ?>

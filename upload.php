@@ -26,6 +26,6 @@ if ($_SERVER['REQUEST_METHOD'] == 'POST') {
 Select File: <input type="file" name="portfolio"><br><br>
 <button type="submit">Upload</button>
 </form>
-
-
+<br><br>
+<button type="button" onclick="location.href='index.php'">Back to List</button>
 <?php include 'footer.php'; ?>

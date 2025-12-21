@@ -45,6 +45,7 @@ Email: <input type="text" name="email" require><br><br>
 Skills: <input type="text" name="skills" require><br><br>
 <button type="submit">Touch me</button>
 </form>
-
+<br><br>
+<button type="button" onclick="location.href='index.php'">Back to List</button>
 
 <?php include 'footer.php'; ?>
